@@ -120,7 +120,7 @@ I've been actively involved in the software world for **6 years**, dedicating mo
 <div align="center">
 
 [![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=c17h19no3-ss&repo=awesome-project&theme=tokyonight&hide_border=true&bg_color=0D1117)](https://github.com/c17h19no3-ss/awesome-project)
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=c17h19no3-ss&repo=another-project&theme=tokyonight&hide_border=true&bg_color=0D1117)](https://github.com/c17h19no3-ss/another-project)
+[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=c17h19no3-ss&repo=prct-framework&theme=tokyonight&hide_border=true&bg_color=0D1117)](https://github.com/c17h19no3-ss/another-project)
 
 </div>
 
